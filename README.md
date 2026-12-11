@@ -1,8 +1,3 @@
-Crafted By-
-
-1) Sumit yadav 2023csb1167
-2) Parvinder 2023csb1143
-3) Jaskaran singh 2023mcb1297
 
 # Freelancing Management System
 
